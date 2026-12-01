@@ -338,6 +338,12 @@
     } catch(e) {}
   }
 
+  // ─── Footer year (updates itself each January) ───
+  try {
+    var yearEl = document.getElementById('footer-year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  } catch(e) {}
+
   // ─── Page router ───
   function showPage(pageId) {
     try {
