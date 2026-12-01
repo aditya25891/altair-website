@@ -509,7 +509,7 @@
   // ─── Handle hash on load / back-forward ───
   function getPageFromHash() {
     var hash = window.location.hash.replace('#', '');
-    var valid = ['home','collections','about','bespoke','education','contact'];
+    var valid = ['home','collections','about','bespoke','education','journal','contact','privacy'];
     return valid.indexOf(hash) > -1 ? hash : 'home';
   }
 
